@@ -1,0 +1,18 @@
+{
+  "prompt_id": "demo_prompt",
+  "version": 1,
+  "template": "Analyze the following customer feedback:\n{{input}}\n\nProvide sentiment and key issues.",
+  "output_schema": {
+    "sentiment": "string",
+    "issues": "list[string]"
+  },
+  "id": "89341c72-ee81-4dbc-addc-4b80681ddc70",
+  "created_at": "2026-01-13T12:00:00",
+  "author": "system",
+  "description": "",
+  "tags": [],
+  "parent_version": null,
+  "status": "deprecated",
+  "performance_metrics": {},
+  "rationale": "Initial version"
+}

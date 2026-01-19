@@ -1,0 +1,183 @@
+[
+  {
+    "input": "I love the new design of the app, but it keeps crashing every time I try to upload a photo. It's really frustrating because I need to post daily.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "app crashes during photo upload",
+        "frustration due to reliability issues"
+      ]
+    }
+  },
+  {
+    "input": "The customer support was amazing! They resolved my billing issue in minutes and were very polite. Will definitely recommend this service to others.",
+    "expected": {
+      "sentiment": "positive",
+      "issues": []
+    }
+  },
+  {
+    "input": "Delivery was two days late, and when it arrived, the package was damaged. The product inside is scratched. I expected better for the price I paid.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "late delivery",
+        "damaged packaging",
+        "scratched product",
+        "poor value for price"
+      ]
+    }
+  },
+  {
+    "input": "I love the new design of the app, but it keeps crashing when I try to upload photos. It's really frustrating because I need to use it for work every day.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "App crashes during photo upload",
+        "Frustration due to work dependency"
+      ]
+    }
+  },
+  {
+    "input": "The customer service was amazing! They resolved my issue in minutes and were so polite. I'm really happy with how everything turned out.",
+    "expected": {
+      "sentiment": "positive",
+      "issues": []
+    }
+  },
+  {
+    "input": "The product arrived late, and when it did, the packaging was damaged. Once I opened it, I found that one of the components was broken. I've contacted support but haven't heard back yet.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "Late delivery",
+        "Damaged packaging",
+        "Broken component",
+        "No response from support"
+      ]
+    }
+  },
+  {
+    "input": "I love the new design of the app! It's so intuitive and easy to navigate. Great job!",
+    "expected": {
+      "sentiment": "positive",
+      "issues": []
+    }
+  },
+  {
+    "input": "The customer service was terrible. I waited over 30 minutes to get a response, and they didn't even solve my problem. Very disappointed.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "long wait time for response",
+        "issue not resolved by support"
+      ]
+    }
+  },
+  {
+    "input": "The product works well, but the battery drains too fast, and the app crashes frequently. Otherwise, the interface is nice.",
+    "expected": {
+      "sentiment": "mixed",
+      "issues": [
+        "battery drains too fast",
+        "app crashes frequently"
+      ]
+    }
+  },
+  {
+    "input": "I love the design and it works well overall, but the app crashes every time I try to upload a photo, and customer support hasn't replied in over a week. This is frustrating because I use it daily for work.",
+    "expected": {
+      "sentiment": "mixed",
+      "issues": [
+        "app crashes during photo upload",
+        "no response from support",
+        "frustration due to work dependency"
+      ]
+    }
+  },
+  {
+    "input": "The product arrived late and the packaging was damaged. When I contacted support, they were polite but couldn't resolve my issue. For the price, I expected much better quality.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "late delivery",
+        "damaged packaging",
+        "issue not resolved by support",
+        "poor value for price"
+      ]
+    }
+  },
+  {
+    "input": "The interface is clean and I enjoy using it, though battery drains quickly after the latest update. It's not perfect, but I still find it useful for most tasks.",
+    "expected": {
+      "sentiment": "mixed",
+      "issues": [
+        "battery drains quickly after update"
+      ]
+    }
+  },
+  {
+    "input": "I love the sleek design and the interface is really intuitive, but the app keeps crashing when I try to upload photos. It's frustrating because I use it daily for work, and no one from support has replied to my emails.",
+    "expected": {
+      "sentiment": "mixed",
+      "issues": [
+        "app crashes during photo upload",
+        "frustration due to work dependency",
+        "no response from support"
+      ]
+    }
+  },
+  {
+    "input": "The delivery was fast and the product looks nice, but the battery drains within two hours even when not in use. I expected better performance for the price, and resetting the device didn't help at all.",
+    "expected": {
+      "sentiment": "mixed",
+      "issues": [
+        "battery drains quickly",
+        "poor value for price"
+      ]
+    }
+  },
+  {
+    "input": "This is terrible. The device doesn't turn on after charging for 12 hours, and when I called customer service, they put me on hold for 45 minutes before disconnecting. I need a refund immediately.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "device does not turn on",
+        "long wait time for customer service",
+        "customer service disconnected call",
+        "refund not processed"
+      ]
+    }
+  },
+  {
+    "input": "I love the design and the interface is really intuitive, but the app crashes every time I try to upload a photo. I need this for my business, so it's been really frustrating. Customer support hasn't replied to my emails.",
+    "expected": {
+      "sentiment": "mixed",
+      "issues": [
+        "app crashes during photo upload",
+        "frustration due to work dependency",
+        "no response from support"
+      ]
+    }
+  },
+  {
+    "input": "The product arrived late and the packaging was damaged. When I tried to set it up, it wouldn't connect to Wi-Fi at all. I contacted support and they were polite but couldn't fix the issue. For the price, I expected better.",
+    "expected": {
+      "sentiment": "negative",
+      "issues": [
+        "late delivery",
+        "damaged packaging",
+        "device fails to connect to wifi",
+        "issue not resolved by support",
+        "poor value for price"
+      ]
+    }
+  },
+  {
+    "input": "This is working perfectly for me so far. The setup was easy and it does exactly what I need. I haven't had any issues and would recommend it to others.",
+    "expected": {
+      "sentiment": "positive",
+      "issues": []
+    }
+  }
+]

@@ -1,0 +1,19 @@
+[
+    {
+      "input": "Hi, my name is Sarah. My email is sarah@gmail.com and I cannot log in.",
+      "expected": {
+        "name": "Sarah",
+        "email": "sarah@gmail.com",
+        "issue": "cannot log in"
+      }
+    },
+    {
+      "input": "This is Ahmed, contact me at ahmed@yahoo.com. My payment failed.",
+      "expected": {
+        "name": "Ahmed",
+        "email": "ahmed@yahoo.com",
+        "issue": "payment failed"
+      }
+    }
+  ]
+  

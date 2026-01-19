@@ -1,0 +1,18 @@
+{
+  "prompt_id": "demo_prompt",
+  "version": 3,
+  "template": "Analyze the following customer feedback:\n{{input}}\n\nExtract the sentiment and key issues mentioned. For issues, generate concise, lowercase phrases that directly reflect the core problem and its immediate context or impact (e.g., emotional effect, frequency, dependency, or expectation mismatch), using only explicitly stated information. Focus on root problems without elaboration, avoiding generic terms, filler phrases, or splitting a single issue into overlapping points. Do not infer causes or broader failures beyond what is directly stated. Use exact or closely aligned phrasing from the input—avoid synonyms or rephrasing that shifts meaning (e.g., use \"crashes during photo upload\" not \"unstable upload feature\"). For emotional impacts, include them only if both the emotion and its specific trigger (e.g., work use, daily need, price expectation) are explicitly mentioned, and phrase them as \"frustration due to work dependency\" only when \"work\" is specified, or \"disappointment due to unmet expectations\" only when expectations are directly referenced. Avoid standalone emotion-based issues unless tightly scoped by stated context. Ensure all issue phrases are minimal, specific, and grounded in the original wording.\n\nOutput must strictly follow this format:\n{\n  \"sentiment\": \"string\",\n  \"issues\": [\"string\", \"string\"]\n}",
+  "output_schema": {
+    "sentiment": "string",
+    "issues": "list[string]"
+  },
+  "id": "abaa4ece-b80f-4c73-a9da-669260337da5",
+  "created_at": "2026-01-15T15:25:08.093642",
+  "author": "system",
+  "description": "",
+  "tags": [],
+  "parent_version": 2,
+  "status": "draft",
+  "performance_metrics": {},
+  "rationale": "Auto-optimized from v5 based on 12 failures."
+}
